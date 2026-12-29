@@ -4,13 +4,14 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-38 merged pull requests across 12 projects, with 50 more in review across 39 projects.
+39 merged pull requests across 13 projects, with 49 more in review across 38 projects.
 
 - **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a Markdown editor for React
 - **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): runs a team of coding agents on your own subscriptions
 - **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (7): React components for AI chat
 - **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (3): an open source IDE for running coding agents in parallel
 - **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2): virtual scrolling for long lists
+- **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a desktop app for Claude Code, Codex and other coding agents
 - **[Microsoft FreeHand](https://github.com/microsoft/FreeHand/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a minimal harness for coding agents
 - **[Chart.js](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): charts for the web
 - **[Zag](https://github.com/chakra-ui/zag/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): UI state machines behind Chakra and Ark
@@ -21,12 +22,12 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ### Latest merged
 
+- [Let Source stage files with non-ASCII names](https://github.com/Threadlines/threadlines/pull/1896) in Threadlines
 - [Partial replies retain errors after follow-ups](https://github.com/assistant-ui/assistant-ui/pull/11954) in assistant-ui
 - [Shows Codex exec script activity](https://github.com/assistant-ui/assistant-ui/pull/11950) in assistant-ui
 - [Draw only the calls that changed when a run grows](https://github.com/assistant-ui/assistant-ui/pull/11940) in assistant-ui
 - [Return queued messages when Stop lands after the reply](https://github.com/microsoft/FreeHand/pull/1178) in Microsoft FreeHand
 - [Keep the note box in view on the last file in View all](https://github.com/stablyai/orca/pull/90599) in Orca
-- [Put the cursor back in a half-typed note when its diff comes back](https://github.com/stablyai/orca/pull/90421) in Orca
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 

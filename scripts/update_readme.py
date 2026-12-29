@@ -9,13 +9,13 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
 USER = "PohTeyToe"
-SKIP_OWNERS = {"PohTeyToe", "TammyMacDonald-YYC", "JobJoy-George"}
 TOKEN = os.environ["GITHUB_TOKEN"]
 
 # Short plain descriptions; anything missing falls back to the repo's own.
 ABOUT = {
     "mdx-editor/editor": "a Markdown editor for React",
     "stablyai/orca": "runs a team of coding agents on your own subscriptions",
+    "Threadlines/threadlines": "a desktop app for Claude Code, Codex and other coding agents",
     "l0ng-ai/openidea": "an open source IDE for running coding agents in parallel",
     "microsoft/FreeHand": "a minimal harness for coding agents",
     "assistant-ui/assistant-ui": "React components for AI chat",
@@ -45,7 +45,7 @@ def search(query):
             headers={"Authorization": f"bearer {TOKEN}"},
         )
         data = json.load(urllib.request.urlopen(req))["data"]["search"]
-        nodes += [n for n in data["nodes"] if n and n["repository"]["owner"]["login"] not in SKIP_OWNERS]
+        nodes += [n for n in data["nodes"] if n]
         if not data["pageInfo"]["hasNextPage"]:
             return nodes
         cursor = data["pageInfo"]["endCursor"]
@@ -64,6 +64,7 @@ DISPLAY = {
     "mui/base-ui": "Base UI",
     "TanStack/virtual": "TanStack Virtual",
     "react-hook-form/react-hook-form": "React Hook Form",
+    "Threadlines/threadlines": "Threadlines",
     "l0ng-ai/openidea": "OpenIDEA",
     "stablyai/orca": "Orca",
     "chakra-ui/zag": "Zag",
@@ -76,8 +77,8 @@ def show(repo):
     return DISPLAY.get(repo, repo.split("/")[1])
 
 
-merged = search(f"author:{USER} is:pr is:merged -user:{USER}")
-open_prs = search(f"author:{USER} is:pr is:open -user:{USER}")
+merged = search(f"author:{USER} is:pr is:public is:merged -user:{USER}")
+open_prs = search(f"author:{USER} is:pr is:public is:open -user:{USER}")
 merged.sort(key=lambda n: n["mergedAt"], reverse=True)
 
 counts = Counter(n["repository"]["nameWithOwner"] for n in merged)
