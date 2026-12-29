@@ -103,7 +103,7 @@ now = datetime.now(timezone.utc)
 today = f"{now:%B} {now.day}, {now.year}"
 readme = f"""# Abdallah Safi
 
-Computer Engineering student at TMU. I build AI products and full-stack apps with TypeScript, React and Node, and I fix bugs in the open source tools I use. I work with Claude Code and say so in every pull request.
+Computer Engineering student at TMU. I build AI products and full-stack apps with TypeScript, React and Node, and I fix bugs in the open source tools I use.
 
 ## Open source
 
