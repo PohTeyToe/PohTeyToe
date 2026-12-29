@@ -4,17 +4,34 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-38 merged pull requests across 12 projects, mostly editors, AI chat interfaces and UI libraries:
+38 merged pull requests across 12 projects, with 50 more in review across 39 projects.
 
-- **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): lists, pasting, images and typing in a Markdown editor for React
-- **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): the Markdown editor, review notes and search
-- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (7): React components for AI chat, from pasted Office text to replies that keep their errors
-- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (3): queued agent messages and drafts
-- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2): scrolling in virtual lists
-- Also merged in [Radix](https://github.com/radix-ui/primitives/pull/4466), [Base UI](https://github.com/mui/base-ui/pull/6720), [React Hook Form](https://github.com/react-hook-form/react-hook-form/pull/14245), [Chart.js](https://github.com/chartjs/Chart.js/pull/12791), [Zag](https://github.com/chakra-ui/zag/pull/3931), [Microsoft FreeHand](https://github.com/microsoft/FreeHand/pull/1178) and [Memos](https://github.com/usememos/memos/pull/6935)
+- **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a Markdown editor for React
+- **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): runs a team of coding agents on your own subscriptions
+- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (7): React components for AI chat
+- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (3): an open source IDE for running coding agents in parallel
+- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2): virtual scrolling for long lists
+- **[Microsoft FreeHand](https://github.com/microsoft/FreeHand/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a minimal harness for coding agents
+- **[Chart.js](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): charts for the web
+- **[Zag](https://github.com/chakra-ui/zag/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): UI state machines behind Chakra and Ark
+- **[Base UI](https://github.com/mui/base-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): unstyled React components from MUI
+- **[Memos](https://github.com/usememos/memos/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a self-hosted notes app
+- **[Radix](https://github.com/radix-ui/primitives/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): accessible React UI building blocks
+- **[React Hook Form](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): forms for React
+
+### Latest merged
+
+- [Partial replies retain errors after follow-ups](https://github.com/assistant-ui/assistant-ui/pull/11954) in assistant-ui
+- [Shows Codex exec script activity](https://github.com/assistant-ui/assistant-ui/pull/11950) in assistant-ui
+- [Draw only the calls that changed when a run grows](https://github.com/assistant-ui/assistant-ui/pull/11940) in assistant-ui
+- [Return queued messages when Stop lands after the reply](https://github.com/microsoft/FreeHand/pull/1178) in Microsoft FreeHand
+- [Keep the note box in view on the last file in View all](https://github.com/stablyai/orca/pull/90599) in Orca
+- [Put the cursor back in a half-typed note when its diff comes back](https://github.com/stablyai/orca/pull/90421) in Orca
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 
 ## Elsewhere
 
 [Portfolio](https://abdallah-safi.vercel.app)
+
+<sub>Updated from GitHub every few hours. Last update December 29, 2026.</sub>
