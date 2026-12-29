@@ -4,15 +4,15 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-48 merged pull requests across 13 projects, with 53 more in review across 39 projects.
+58 merged pull requests across 13 projects, with 51 more in review across 41 projects.
 
 - **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): React components for AI chat
 - **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a Markdown editor for React
+- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (9): an open source IDE for running coding agents in parallel
 - **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): runs a team of coding agents on your own subscriptions
-- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (6): an open source IDE for running coding agents in parallel
-- **[t3code-docker](https://github.com/dizys/t3code-docker/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (3): runs T3 Code in Docker, with a built-in control panel
+- **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (6): a desktop app for Claude Code, Codex and other coding agents
+- **[t3code-docker](https://github.com/dizys/t3code-docker/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (5): runs T3 Code in Docker, with a built-in control panel
 - **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2): virtual scrolling for long lists
-- **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a desktop app for Claude Code, Codex and other coding agents
 - **[Microsoft FreeHand](https://github.com/microsoft/FreeHand/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): a minimal harness for coding agents
 - **[Chart.js](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): charts for the web
 - **[Zag](https://github.com/chakra-ui/zag/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): UI state machines behind Chakra and Ark
@@ -22,12 +22,12 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ### Latest merged
 
-- [Ask before removing folders with a nested Git checkout](https://github.com/dizys/t3code-docker/pull/254) in t3code-docker
-- [Keep a file's byte order mark when saving](https://github.com/dizys/t3code-docker/pull/252) in t3code-docker
-- [Close the editors opened by result position tests](https://github.com/l0ng-ai/openidea/pull/14743) in OpenIDEA
-- [Show imported modules without reopening Project Structure](https://github.com/l0ng-ai/openidea/pull/14711) in OpenIDEA
-- [Find the TypeScript plugin beside the selected Node.js](https://github.com/l0ng-ai/openidea/pull/14748) in OpenIDEA
-- [Labels edit fields for screen readers](https://github.com/assistant-ui/assistant-ui/pull/11924) in assistant-ui
+- [Create new projects on SSH hosts](https://github.com/l0ng-ai/openidea/pull/14681) in OpenIDEA
+- [Keep template handlers typed when setup spreads toRefs](https://github.com/l0ng-ai/openidea/pull/14918) in OpenIDEA
+- [Close the details sheet for Rename and Move to Trash on a phone](https://github.com/dizys/t3code-docker/pull/255) in t3code-docker
+- [Don't act on the previous file while Details loads](https://github.com/dizys/t3code-docker/pull/256) in t3code-docker
+- [Keep deep files when cleaning up worktrees on Windows](https://github.com/Threadlines/threadlines/pull/1906) in Threadlines
+- [Expire unanswered provider prompts after a crash](https://github.com/Threadlines/threadlines/pull/1905) in Threadlines
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 
