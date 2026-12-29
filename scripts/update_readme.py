@@ -79,7 +79,11 @@ def show(repo):
     return DISPLAY.get(repo, repo.split("/")[1])
 
 
+# Merged and later undone by the project, so they no longer count.
+REVERTED = {"https://github.com/react-hook-form/react-hook-form/pull/14245"}
+
 merged = search(f"author:{USER} is:pr is:public is:merged -user:{USER}")
+merged = [n for n in merged if n["url"] not in REVERTED]
 open_prs = search(f"author:{USER} is:pr is:public is:open -user:{USER}")
 merged.sort(key=lambda n: n["mergedAt"], reverse=True)
 
