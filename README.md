@@ -4,19 +4,19 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-104 merged pull requests across 21 projects, with 56 more in review across 38 projects.
+131 merged pull requests across 21 projects, with 51 more in review across 37 projects.
 
+- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (29): an open source IDE for running coding agents in parallel
+- **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (15): a Markdown editor for React
 - **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (15): React components for AI chat
-- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (13): an open source IDE for running coding agents in parallel
-- **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a Markdown editor for React
-- **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (10): a desktop app for Claude Code, Codex and other coding agents
+- **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a desktop app for Claude Code, Codex and other coding agents
+- **[java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (9): a Java language server written in Rust
 - **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (9): runs a team of coding agents on your own subscriptions
 - **[genoffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8)
 - **[Alto](https://github.com/assistant-ui/Alto/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): alto - web apps as files
 - **[t3code-docker](https://github.com/dizys/t3code-docker/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (6): runs T3 Code in Docker, with a built-in control panel
-- **[java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (5): a Java language server written in Rust
+- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (5): virtual scrolling for long lists
 - **[IronCalc](https://github.com/ironcalc/IronCalc/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (5): main engine of the IronCalc ecosystem
-- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (3): virtual scrolling for long lists
 - **[ragflow](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2)
 - **[reka-ui](https://github.com/unovue/reka-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1)
 - **[bits-ui](https://github.com/huntabyte/bits-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (1): the headless components for Svelte
@@ -30,12 +30,12 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ### Latest merged
 
-- [Keep a saved preview note beside the text it quotes](https://github.com/stablyai/orca/pull/90289) in Orca
-- [Keep long filenames inside attachment tooltips](https://github.com/assistant-ui/assistant-ui/pull/11933) in assistant-ui
-- [Switching conversations during a scroll opens the latest message](https://github.com/assistant-ui/assistant-ui/pull/11948) in assistant-ui
-- [Shows accurate shell commands and structured MCP output](https://github.com/assistant-ui/assistant-ui/pull/12052) in assistant-ui
-- [Keep footnotes and endnotes of Word documents](https://github.com/infiniflow/ragflow/pull/24457) in ragflow
-- [Keep table cells apart in docs read](https://github.com/genspark-ai/genoffice/pull/3530) in genoffice
+- [Stop Undo from crashing the window after Replace All or Join Lines makes a long line](https://github.com/l0ng-ai/openidea/pull/15984) in OpenIDEA
+- [Show the Spring Boot configuration format in New Project](https://github.com/l0ng-ai/openidea/pull/15981) in OpenIDEA
+- [Speed up large changelist drops in the Commit window](https://github.com/l0ng-ai/openidea/pull/15983) in OpenIDEA
+- [Commit a file edited after Undo Commit as it is on disk](https://github.com/l0ng-ai/openidea/pull/15933) in OpenIDEA
+- [Keep this computer's SSH configurations in a remote window](https://github.com/l0ng-ai/openidea/pull/15949) in OpenIDEA
+- [Indent branch folders under their parent groups](https://github.com/l0ng-ai/openidea/pull/15954) in OpenIDEA
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 
