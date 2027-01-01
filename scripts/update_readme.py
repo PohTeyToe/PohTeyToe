@@ -27,6 +27,12 @@ ABOUT = {
     "chartjs/Chart.js": "charts for the web",
     "chakra-ui/zag": "UI state machines behind Chakra and Ark",
     "usememos/memos": "a self-hosted notes app",
+    "genspark-ai/genoffice": "an open source office suite with a built-in AI agent",
+    "bytedance/deer-flow": "an open source agent that researches, codes and creates",
+    "ironcalc/IronCalc": "an open source spreadsheet engine",
+    "infiniflow/ragflow": "lets AI agents search and use your documents",
+    "chhoumann/t3-pstack": "a set of agent skills for T3 Code",
+    "unovue/reka-ui": "accessible UI components for Vue",
 }
 
 
