@@ -4,17 +4,17 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-155 merged pull requests across 23 projects, with 54 more in review across 37 projects.
+161 merged pull requests across 23 projects, with 54 more in review across 37 projects.
 
-- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (36): an open source IDE for running coding agents in parallel
+- **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (39): an open source IDE for running coding agents in parallel
+- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (16): React components for AI chat
 - **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (16): a Markdown editor for React
-- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (15): React components for AI chat
 - **[java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (14): a Java language server written in Rust
 - **[genoffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (13): an open source office suite with a built-in AI agent
 - **[Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (12): runs a team of coding agents on your own subscriptions
 - **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (11): a desktop app for Claude Code, Codex and other coding agents
-- **[Alto](https://github.com/assistant-ui/Alto/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): alto - web apps as files
-- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (6): virtual scrolling for long lists
+- **[TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): virtual scrolling for long lists
+- **[Alto](https://github.com/assistant-ui/Alto/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (8): alto - private cloud for internal AI apps
 - **[t3code-docker](https://github.com/dizys/t3code-docker/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (6): runs T3 Code in Docker, with a built-in control panel
 - **[IronCalc](https://github.com/ironcalc/IronCalc/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (5): an open source spreadsheet engine
 - **[ragflow](https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (2): lets AI agents search and use your documents
@@ -32,12 +32,12 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ### Latest merged
 
-- [Check that a detach resets every field](https://github.com/TanStack/virtual/pull/1535) in TanStack Virtual
-- [Reopen an SSH project in its dev container](https://github.com/l0ng-ai/openidea/pull/16092) in OpenIDEA
-- [Keep the JVM running when the debugger reads a frame after HotSwap](https://github.com/l0ng-ai/java-analyzer/pull/1312) in java-analyzer
-- [Support force return and throw exception on the top Java frame](https://github.com/l0ng-ai/java-analyzer/pull/1310) in java-analyzer
-- [Inherit Lombok accessor options from enclosing types](https://github.com/l0ng-ai/java-analyzer/pull/1311) in java-analyzer
-- [Skip Remove unused field when its initializer needs to run](https://github.com/l0ng-ai/java-analyzer/pull/1306) in java-analyzer
+- [Answer the new definition command in the configuration navigation page](https://github.com/l0ng-ai/openidea/pull/16178) in OpenIDEA
+- [Move the attach code and the scroll handler out of `_willUpdate`](https://github.com/TanStack/virtual/pull/1537) in TanStack Virtual
+- [Fix the two Windows checks that fail on main](https://github.com/l0ng-ai/openidea/pull/16164) in OpenIDEA
+- [Keep the indent chosen in the status bar with a formatting profile](https://github.com/l0ng-ai/openidea/pull/16158) in OpenIDEA
+- [Shows textless errors and compactions in transcripts](https://github.com/assistant-ui/assistant-ui/pull/12071) in assistant-ui
+- [Move the scroll writes into their own class](https://github.com/TanStack/virtual/pull/1536) in TanStack Virtual
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 
