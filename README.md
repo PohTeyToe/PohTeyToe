@@ -4,11 +4,11 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ## Open source
 
-182 merged pull requests across 23 projects, with 49 more in review across 36 projects.
+194 merged pull requests across 23 projects, with 45 more in review across 35 projects.
 
 - **[OpenIDEA](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (41): an open source IDE for running coding agents in parallel
-- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (20): React components for AI chat
-- **[java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (19): a Java language server written in Rust
+- **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (28): React components for AI chat
+- **[java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (23): a Java language server written in Rust
 - **[genoffice](https://github.com/genspark-ai/genoffice/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (18): an open source office suite with a built-in AI agent
 - **[MDXEditor](https://github.com/mdx-editor/editor/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (16): a Markdown editor for React
 - **[Threadlines](https://github.com/Threadlines/threadlines/pulls?q=is%3Apr+author%3APohTeyToe+is%3Amerged)** (13): a desktop app for Claude Code, Codex and other coding agents
@@ -32,12 +32,12 @@ Computer Engineering student at TMU. I build AI products and full-stack apps wit
 
 ### Latest merged
 
-- [Stopped runs read as cancelled](https://github.com/assistant-ui/assistant-ui/pull/12132) in assistant-ui
-- [System-step errors stand out in transcripts](https://github.com/assistant-ui/assistant-ui/pull/12112) in assistant-ui
-- [Include tokens for Codex tool-call answers](https://github.com/assistant-ui/assistant-ui/pull/12068) in assistant-ui
-- [Hides Codex scripts that repeat command results](https://github.com/assistant-ui/assistant-ui/pull/12070) in assistant-ui
-- [Show a running reply after a reload in Firefox](https://github.com/bytedance/deer-flow/pull/10229) in deer-flow
-- [Only revert the files you select](https://github.com/Threadlines/threadlines/pull/1960) in Threadlines
+- [Don't call a setting unknown when Find References finds its reader](https://github.com/l0ng-ai/java-analyzer/pull/1334) in java-analyzer
+- [Organize imports only when nothing else would be erased](https://github.com/l0ng-ai/java-analyzer/pull/1337) in java-analyzer
+- [Keep existing type arguments when completing a class after new](https://github.com/l0ng-ai/java-analyzer/pull/1336) in java-analyzer
+- [Recognize Lombok getters and withers on record components](https://github.com/l0ng-ai/java-analyzer/pull/1335) in java-analyzer
+- [Background commands show their final status](https://github.com/assistant-ui/assistant-ui/pull/12143) in assistant-ui
+- [Scrolling tables have screen-reader names](https://github.com/assistant-ui/assistant-ui/pull/12142) in assistant-ui
 
 [All my open source pull requests](https://github.com/pulls?q=is%3Apr+author%3APohTeyToe+-user%3APohTeyToe)
 
